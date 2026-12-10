@@ -16,7 +16,7 @@ def test_get_posts():
 
     secs = time.perf_counter() - start
 
-   assert response.status_code == 500
+   assert response.status_code == 200
     assert secs <= MAX_SECONDS
 
     data = response.json()
